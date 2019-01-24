@@ -19,3 +19,22 @@ Follow the steps to get your token which will look like this:
 # Hit save and done!
 
 ![](https://i.imgur.com/pZq9kbh.png)
+
+# Entities
+
+You can reference some telegram entities in the message which are saved as
+
+```
+{
+  "t_id": 104335205,
+  "t_is_bot": false,
+  "t_first_name": "Jack",
+  "t_last_name": "DH",
+  "t_username": "jackdh",
+  "t_language_code": "en"
+}
+```
+
+Then use them like this:
+
+![](https://i.imgur.com/jAp37YQ.png)
