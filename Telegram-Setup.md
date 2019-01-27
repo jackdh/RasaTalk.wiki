@@ -24,6 +24,8 @@ Follow the steps to get your token which will look like this:
 
 You can reference some telegram entities in the message which are saved as
 
+If the user sends a command like `/yt a video` `t_user_message` will equal just `a video`
+
 ```
 {
   "t_id": 104335205,
@@ -31,7 +33,8 @@ You can reference some telegram entities in the message which are saved as
   "t_first_name": "Jack",
   "t_last_name": "DH",
   "t_username": "jackdh",
-  "t_language_code": "en"
+  "t_language_code": "en",
+  "t_user_message": "This is the message the user send"
 }
 ```
 
