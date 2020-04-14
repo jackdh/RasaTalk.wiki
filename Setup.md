@@ -52,6 +52,12 @@ You should now be able to get up and runnning with the following command. When y
 yarn start
 ```
 
+or
+
+```
+npm run start
+```
+
 ## Logging in
 
 When you first hit the URL you will be required to `login` or `register`. The first user who registers will be made an admin. Admins have full wildcard control on the site so a better idea would be to dole out individual permissions to each user.
